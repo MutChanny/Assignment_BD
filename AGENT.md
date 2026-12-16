@@ -1,0 +1,2 @@
+- finish initialize backend project structure 
+-authentication and verify 
